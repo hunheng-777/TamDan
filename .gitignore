@@ -1,0 +1,20 @@
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Private keys and secrets
+*.pem
+.env
+
+# VS Code settings
+.vscode/
