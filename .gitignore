@@ -1,0 +1,25 @@
+# Virtual environment and Python cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and runtime data - NEVER commit these
+keys/
+data/
+*.db
+*.pem
+hmac.key
+test-keys/
+attacker-keys/
+
+# Local experiments
+scratch.py
+test-data/
+test-watch/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
